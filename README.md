@@ -85,25 +85,6 @@ This approach also makes the results easier to interpret from a business perspec
 
 
 
-## Project Structure
-
-
-fraud-detection-analysis/
-│
-├── data/
-│   └── credit_card_transactions.csv
-│
-├── notebooks/
-│   └── fraud_eda.ipynb
-│
-├── images/
-│   └── eda_plots.png
-│
-├── README.md
-└── requirements.txt
-```
-
-
 
 ## What I Learned
 
